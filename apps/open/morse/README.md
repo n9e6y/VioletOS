@@ -1,4 +1,4 @@
-# Telegraph
+# Morse
 
 Morse code for VioletOS ([mission #194](https://github.com/Immortal-Protocols/VioletOS/issues/194)). Offline; its only capability is `audio-out`.
 

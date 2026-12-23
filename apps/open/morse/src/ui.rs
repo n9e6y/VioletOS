@@ -642,7 +642,7 @@ impl App {
         let f = &self.type_;
         cv.set_clip(area);
         cv.fill(area, fp::g().chassis);
-        parts::title(cv, f, "Telegraph", false);
+        parts::title(cv, f, "Morse", false);
         parts::segmented(cv, f, TABS.0, TABS.1, TABS.2, &TAB_NAMES, self.set.tab as f32, self.set.tab, false);
         self.stepper(cv, X, &format!("{} wpm", self.set.wpm), Hit::Speed(-1), Hit::Speed(1));
         let right = X + STEP_W + GAP;

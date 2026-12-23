@@ -1,4 +1,4 @@
-//! Telegraph: key Morse with one finger or two, hear a typed message, and learn the characters by ear.
+//! Morse: key it with one finger or two, hear a typed message, and learn the characters by ear.
 mod code;
 mod engine;
 mod keyer;
@@ -33,7 +33,7 @@ fn main() {
         let _ = sound.send(Message::Sound(r));
     });
     let mut canvas = screen.canvas();
-    println!("telegraph: ready");
+    println!("morse: ready");
     loop {
         let area = app.take_dirty().intersect(canvas.bounds());
         if !area.is_empty() {
