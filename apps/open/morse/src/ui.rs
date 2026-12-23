@@ -214,7 +214,7 @@ impl App {
             koch: store.progress(),
             lesson: Lesson::Idle,
             type_: Typography::load(),
-            keyboard: Keyboard::with_action("send"),
+            keyboard: Keyboard::with_action("send").without_emoji(),
             fonts: Fonts::load(),
             held: None,
             repeat: None,
