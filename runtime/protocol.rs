@@ -351,6 +351,8 @@ pub const CELLULAR: u32 = 36;
 pub const CELL_CMD_SET_ENABLED: u32 = 1;
 pub const CELL_CMD_SET_APN: u32 = 2;
 pub const CELL_CMD_SET_PIN: u32 = 3;
+/// arg: absolute byte ceiling (MAX disables), data: day and reboot floor.
+pub const CELL_CMD_METER: u32 = 4;
 pub const CELL_FLAG_AVAILABLE: u32 = 1 << 7;
 pub const CELL_FLAG_ENABLED: u32 = 1 << 8;
 pub const CELL_FLAG_NAS_REG: u32 = 1 << 9;
@@ -760,6 +762,9 @@ pub const EV_WAITED: u32 = 8;
 pub const EV_IDLE: u32 = 16;
 pub const EV_ANSWER: u32 = 32;
 pub const EV_ALLOW: u32 = 64;
+/// A pending question went away without a user answer (SCREEN_SYNC data[16..20] is its pid).
+/// Leave bits 13–15 available for the typed consent answers in the credential stack.
+pub const EV_PROMPT_GONE: u32 = 1 << 16;
 /// The band was held for a second: go Home.
 pub const EV_HOME: u32 = 128;
 /// Short tap on the left ear of the top band (start when off, stop when on).
